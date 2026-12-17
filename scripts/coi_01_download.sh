@@ -6,8 +6,8 @@
 #   (b) BOLD Systems public portal API (genus Cephalopholis), fail-safe:
 #       if BOLD cannot be reached, the pipeline continues with GenBank only.
 #
-# Run from Terminal (Python environment with Biopython active, the same one used for
-# verify_saudi_records.py, because steps 1b and 2 need Python/Biopython):
+# Run from Terminal (Python environment with Biopython active,
+# because steps 1b and 2 need Python/Biopython):
 #   cd tomato-hind-omics-review   # repository root
 #   bash scripts/coi_01_download.sh
 # =============================================================================

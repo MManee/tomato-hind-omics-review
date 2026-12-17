@@ -1,0 +1,17 @@
+Run started: 2026-12-15 10:46:29 +03
+edirect: 26.3
+python: Python 3.12.15
+biopython: 1.88
+Query nuccore: Cephalopholis[Organism]
+  (re-using summaries from the earlier run)
+  nuccore records: 2440
+  records longer than 100000 bp (not downloaded): 136
+  already downloaded: 2200; to download: 153
+  GenBank records downloaded: 2353
+  assemblies: 15
+  SRA runs: 451
+  BioSamples: 451
+Records classified: 2353
+16S rRNA sequences extracted: 173; 12S rRNA sequences extracted: 175
+Mitogenome-length records without rRNA annotation: 2 (ON243589.1, OZ362906.1)
+Finished: 2026-12-15 10:49:30 +03

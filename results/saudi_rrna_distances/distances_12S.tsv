@@ -1,0 +1,172 @@
+reference	species	country	voucher_or_isolate	same_submission	refseq	compared	coverage	differences	p_distance	internal_gap_openings	difference_positions
+AY949382.1	Cephalopholis nigripinnis			False	False	130	0.276	0	0.0	1	
+AY949404.1	Cephalopholis sonnerati			False	False	136	0.289	0	0.0	0	
+AY949408.1	Cephalopholis urodeta			False	False	130	0.276	0	0.0	0	
+JN157674.1	Cephalopholis argus			False	False	2	0.004	0	0.0	0	
+KM656792.1	Cephalopholis oligosticta		L178	False	False	101	0.214	0	0.0	0	
+KM656794.1	Cephalopholis spiloparaea		RP1908	False	False	89	0.189	0	0.0	0	
+KX298703.1	Cephalopholis oligosticta	Saudi Arabia	ND_3_rep1	True	False	471	1.0	0	0.0	0	
+KX298704.1	Cephalopholis oligosticta	Saudi Arabia	ND_3_rep2	True	False	471	1.0	0	0.0	0	
+KX298705.1	Cephalopholis oligosticta	Saudi Arabia	ND_5_rep1	True	False	471	1.0	0	0.0	0	
+KX298706.1	Cephalopholis oligosticta	Saudi Arabia	ND_5_rep2	True	False	471	1.0	0	0.0	0	
+MH553032.1	Cephalopholis oligosticta		Ez3_1_12sA	False	False	84	0.178	0	0.0	0	
+MH553038.1	Cephalopholis sexmaculata		Ez9_4_12sA	False	False	84	0.178	0	0.0	0	
+ON889088.1	Cephalopholis urodeta	Indonesia: West Papua Lengguru	REF-17-0583	False	False	125	0.265	0	0.0	0	
+ON889089.1	Cephalopholis urodeta	Indonesia: West Papua Lengguru	REF-17-0584	False	False	125	0.265	0	0.0	0	
+ON889090.1	Cephalopholis urodeta	Indonesia: West Papua Lengguru	REF-17-0585	False	False	125	0.265	0	0.0	0	
+PV414231.1	Cephalopholis fulva	Mexico	29S30	False	False	1	0.002	0	0.0	0	
+PX578605.1	Cephalopholis boenak	Viet Nam: Kien Giang, Phu Quoc Island	4.2.329.a	False	False	1	0.002	0	0.0	0	
+KU681001.1	Cephalopholis sonnerati			False	False	144	0.306	1	0.69	0	376
+HQ592298.1	Cephalopholis sonnerati	South Africa	KZN4A	False	False	122	0.259	1	0.82	0	388
+HQ592299.1	Cephalopholis sonnerati	South Africa	KZN4B	False	False	122	0.259	1	0.82	0	388
+HQ592300.1	Cephalopholis sonnerati	South Africa	KZN4C	False	False	122	0.259	1	0.82	0	388
+KC593378.1	Cephalopholis sonnerati			False	False	471	1.0	4	0.85	0	77,178,190,220
+NC_022143.1	Cephalopholis sonnerati			False	True	471	1.0	4	0.85	0	77,178,190,220
+OZ556861.1	Cephalopholis sonnerati			False	False	471	1.0	4	0.85	0	77,178,190,220
+PZ210651.1	Cephalopholis sonnerati		USNM:FISH:405896	False	False	471	1.0	4	0.85	0	77,178,190,220
+MH553046.1	Cephalopholis hemistiktos		Ez18_1_12sA	False	False	84	0.178	1	1.19	0	398
+KU891818.2	Cephalopholis urodeta			False	False	471	1.0	6	1.27	0	31,38,46,220,225,234
+MZ411547.1	Cephalopholis urodeta	China		False	False	471	1.0	6	1.27	0	31,38,46,220,225,234
+NC_030057.1	Cephalopholis urodeta			False	True	471	1.0	6	1.27	0	31,38,46,220,225,234
+AY949400.1	Cephalopholis miniata			False	False	138	0.293	2	1.45	0	387,402
+ON888682.1	Cephalopholis miniata	Indonesia: West Papua Lengguru	REF-17-0011	False	False	125	0.265	2	1.6	0	387,402
+ON889092.1	Cephalopholis miniata	Indonesia: West Papua Lengguru	REF-17-0592	False	False	125	0.265	2	1.6	0	387,402
+KJ469385.1	Cephalopholis sexmaculata		F264	False	False	471	1.0	8	1.7	0	14,31,46,109,220,234,239,387
+NC_024100.1	Cephalopholis sexmaculata		F264	False	True	471	1.0	8	1.7	0	14,31,46,109,220,234,239,387
+PZ210646.1	Cephalopholis sexmaculata		USNM:FISH:403164	False	False	471	1.0	8	1.7	0	14,31,46,109,220,234,239,387
+AB974528.1	Cephalopholis urodeta		BSKU:59584	False	False	169	0.359	3	1.78	0	220,225,234
+AB974529.1	Cephalopholis urodeta		OCF(Okinawa Churashima Foundation)-P20130603-2	False	False	169	0.359	3	1.78	0	220,225,234
+LC021263.1	Cephalopholis sonnerati		Ichthyological Collection, Museum of Natural Science, University of the Philippines, Visayas, No. 1096	False	False	169	0.359	3	1.78	0	178,190,220
+LC026639.1	Cephalopholis urodeta		KAUM:I:50164	False	False	169	0.359	3	1.78	0	220,225,234
+LC278018.1	Cephalopholis sexmaculata		FRLM:40010	False	False	169	0.359	3	1.78	0	220,234,239
+LC729855.1	Cephalopholis sonnerati	Japan:Kochi, Otsuki, off Nishidomari	Kuroshio Biological Research Foundation KBF-I 449	False	False	169	0.359	3	1.78	0	178,190,220
+MZ598110.1	Cephalopholis urodeta	French Polynesia	MOH019	False	False	169	0.359	3	1.78	0	220,225,234
+MZ598160.1	Cephalopholis sexmaculata	French Polynesia	MOH155	False	False	169	0.359	3	1.78	0	220,234,239
+MZ605554.1	Cephalopholis sexmaculata		SW59	False	False	169	0.359	3	1.78	0	220,234,239
+KX758566.1	Cephalopholis taeniops		CBRG/F.160409/CT001	False	False	139	0.295	3	2.16	1	370,387,402
+AY949389.1	Cephalopholis cyanostigma			False	False	137	0.291	3	2.19	1	387,398,402
+AY949325.1	Cephalopholis boenak			False	False	136	0.289	3	2.21	1	378,398,402
+AY949327.1	Cephalopholis leopardus			False	False	135	0.287	3	2.22	0	370,387,398
+AY949395.1	Cephalopholis fulva			False	False	135	0.287	3	2.22	1	387,398,402
+AY949385.1	Cephalopholis cruentata			False	False	132	0.28	3	2.27	2	387,401,402
+AY949387.1	Cephalopholis taeniops			False	False	132	0.28	3	2.27	1	370,387,402
+PX022897.1	Cephalopholis cruentata	Colombia: Santa Marta	12S_CCr	False	False	130	0.276	3	2.31	1	387,401,402
+OZ556071.1	Cephalopholis miniata	Australia:WA		False	False	471	1.0	11	2.34	0	14,31,38,46,77,109,220,234,239,387,402
+OZ556204.1	Cephalopholis miniata	Australia:Indian Ocean Territories		False	False	471	1.0	11	2.34	0	14,31,38,46,77,109,220,234,239,387,402
+PZ210647.1	Cephalopholis miniata		USNM:FISH:403165	False	False	471	1.0	11	2.34	0	14,31,38,46,77,109,220,234,239,387,402
+MH553042.1	Cephalopholis miniata		Ez13_2_12sA	False	False	84	0.178	2	2.38	0	402,438
+ON888915.1	Cephalopholis aurantia	Indonesia: West Papua Lengguru	REF-17-0343	False	False	125	0.265	3	2.4	0	387,398,402
+ON889809.1	Cephalopholis aurantia	Indonesia: West Papua Lengguru	REF-17-1747	False	False	125	0.265	3	2.4	0	387,398,402
+MH248173.1	Cephalopholis hemistiktos	Qatar	ZMUC P2394666	False	False	314	0.667	8	2.55	0	190,220,223,261,276,377,387,398
+OZ556110.1	Cephalopholis sexmaculata			False	False	471	1.0	12	2.55	0	14,27,31,38,46,77,109,220,234,239,387,402
+PQ846874.1	Cephalopholis hemistiktos	Qatar	TE02	False	False	289	0.614	8	2.77	0	190,220,223,261,276,377,387,398
+AY949326.1	Cephalopholis igarashiensis			False	False	136	0.289	4	2.94	1	380,381,387,450
+AY949396.1	Cephalopholis panamensis			False	False	136	0.289	4	2.94	1	386,387,401,402
+LC499211.1	Cephalopholis leopardus		NSMT:P:75466	False	False	169	0.359	5	2.96	0	185,190,221,239,276
+MZ598247.1	Cephalopholis leopardus	French Polynesia	MParis0038	False	False	169	0.359	5	2.96	0	185,190,221,239,276
+KM656789.1	Cephalopholis aurantia		XMI47	False	False	101	0.214	3	2.97	0	387,398,402
+KM656790.1	Cephalopholis hemistiktos		MIC102	False	False	101	0.214	3	2.97	0	377,387,398
+MW560467.1	Cephalopholis leopardus			False	False	471	1.0	14	2.97	0	28,30,34,35,46,104,185,190,221,239,276,370,387,398
+NC_065827.1	Cephalopholis leopardus			False	True	471	1.0	14	2.97	0	28,30,34,35,46,104,185,190,221,239,276,370,387,398
+PZ210649.1	Cephalopholis leopardus		USNM:FISH:403197	False	False	471	1.0	14	2.97	0	28,30,34,35,46,104,185,190,221,239,276,370,387,398
+PX022898.1	Cephalopholis panamensis	Colombia: Isla Gorgona	12S_CP	False	False	130	0.276	4	3.08	1	386,387,401,402
+ON243589.1	Cephalopholis aurantia			False	False	468	0.994	15	3.21	2	35,37,46,77,100,104,190,220,261,276,282,299,387,398,402
+OZ555956.1	Cephalopholis aurantia			False	False	468	0.994	15	3.21	2	35,37,46,77,100,104,190,220,261,276,282,299,387,398,402
+OZ556069.1	Cephalopholis aurantia	Australia:Indian Ocean Territories		False	False	468	0.994	15	3.21	2	35,37,46,77,100,104,190,220,261,276,282,299,387,398,402
+OZ556148.1	Cephalopholis aurantia	Australia:Indian Ocean Territories		False	False	468	0.994	15	3.21	2	35,37,46,77,100,104,190,220,261,276,282,299,387,398,402
+PZ507583.1	Cephalopholis aurantia	Pacific Ocean: Philippines	USNM:FISH:443280	False	False	468	0.994	15	3.21	2	35,37,46,77,100,104,190,220,261,276,282,299,387,398,402
+ON889340.1	Cephalopholis cyanostigma	Indonesia: West Papua Lengguru	REF-17-0952	False	False	124	0.263	4	3.23	1	349,387,398,402
+ON889362.1	Cephalopholis boenak	Indonesia: West Papua Lengguru	REF-17-0981	False	False	124	0.263	4	3.23	1	349,378,398,402
+ON889444.1	Cephalopholis boenak	Indonesia: West Papua Lengguru	REF-17-1105	False	False	124	0.263	4	3.23	1	349,378,398,402
+ON889456.1	Cephalopholis cyanostigma	Indonesia: West Papua Lengguru	REF-17-1118	False	False	124	0.263	4	3.23	1	349,387,398,402
+ON889896.1	Cephalopholis boenak	Indonesia: West Papua Lengguru	REF-17-1921	False	False	124	0.263	4	3.23	1	349,378,398,402
+KM656791.1	Cephalopholis microprion		I33715052	False	False	90	0.191	3	3.33	0	387,398,402
+AB974527.1	Cephalopholis aurantia		OCF(Okinawa Churashima Foundation)-P20130527-1	False	False	169	0.359	6	3.55	0	190,220,261,276,282,299
+LC026637.1	Cephalopholis aurantia		KAUM:I:57256	False	False	169	0.359	6	3.55	0	190,220,261,276,282,299
+MZ598450.1	Cephalopholis sonnerati	French Polynesia	Mparis1051	False	False	169	0.359	6	3.55	0	190,220,261,276,282,299
+MH553045.1	Cephalopholis argus		Ez17_1_12sA	False	False	84	0.178	3	3.57	0	398,402,454
+AY949370.1	Cephalopholis formosa			False	False	136	0.289	5	3.68	1	376,378,387,398,402
+MW560468.1	Cephalopholis spiloparaea			False	False	469	0.996	18	3.84	2	14,35,36,37,46,77,100,104,194,218,261,276,277,282,370,387,398,402
+NC_065828.1	Cephalopholis spiloparaea			False	True	469	0.996	18	3.84	2	14,35,36,37,46,77,100,104,194,218,261,276,277,282,370,387,398,402
+PZ554652.1	Cephalopholis aurantia	Viet Nam: Spratly Islands	CeA 074	False	False	469	0.996	18	3.84	2	14,35,36,37,46,100,104,194,218,220,261,276,277,282,370,387,398,402
+NC_087987.1	Cephalopholis fulva	Brazil: Pernambuco		False	True	466	0.989	18	3.86	4	3,37,46,68,77,129,190,234,239,247,260,276,282,294,301,387,398,402
+OZ362906.1	Cephalopholis fulva	Atlantic Ocean:France | Guadeloupe | Ilet a Cabrit | Ti-Charlie		False	False	466	0.989	18	3.86	4	3,37,46,68,77,129,190,234,239,247,260,276,282,294,301,387,398,402
+PP032959.1	Cephalopholis fulva	Brazil: Pernambuco		False	False	466	0.989	18	3.86	4	3,37,46,68,77,129,190,234,239,247,260,276,282,294,301,387,398,402
+PV276238.1	Cephalopholis fulva	Curacao: Atlantic Ocean, Curacao	USNM:FISH:414646	False	False	466	0.989	18	3.86	4	3,37,46,68,77,129,190,234,239,247,260,276,282,294,301,387,398,402
+PX987546.1	Cephalopholis fulva			False	False	466	0.989	18	3.86	4	3,37,46,68,77,129,190,234,239,247,260,276,282,294,301,387,398,402
+NC_086959.1	Cephalopholis taeniops			False	True	467	0.992	19	4.07	4	28,46,77,188,190,217,218,222,234,239,247,253,260,276,282,305,370,387,402
+OQ420715.1	Cephalopholis taeniops			False	False	467	0.992	19	4.07	4	28,46,77,188,190,217,218,222,234,239,247,253,260,276,282,305,370,387,402
+PQ628740.1	Cephalopholis taeniops	Guinea-Bissau: Bissau, Bissau, Porto de Bandim	AB-041	False	False	467	0.992	19	4.07	4	28,46,77,188,190,217,218,222,234,239,247,253,260,276,282,305,370,387,402
+LC026622.1	Cephalopholis spiloparaea		OCF(Okinawa Churaumi Foundation)-P20071010-2	False	False	169	0.359	7	4.14	0	190,194,218,261,276,277,282
+LC026647.1	Cephalopholis spiloparaea		KAUM:I:63218	False	False	169	0.359	7	4.14	0	194,218,220,261,276,277,282
+MW423580.1	Cephalopholis miniata			False	False	469	0.996	20	4.26	2	14,35,36,37,46,100,104,190,194,218,220,239,261,276,277,282,370,387,398,402
+NC_060350.1	Cephalopholis miniata			False	True	469	0.996	20	4.26	2	14,35,36,37,46,100,104,190,194,218,220,239,261,276,277,282,370,387,398,402
+PZ253495.1	Cephalopholis microprion		USNM:FISH:403361	False	False	465	0.987	20	4.3	6	45,46,68,190,191,194,216,222,224,234,239,247,260,275,276,282,299,387,398,402
+KX758570.1	Cephalopholis nigri		CBRG/F.160710/CN001	False	False	139	0.295	6	4.32	1	358,370,377,386,398,402
+KM656788.1	Cephalopholis argus		CargPK1	False	False	90	0.191	4	4.44	0	387,398,402,454
+AY949371.1	Cephalopholis polleni			False	False	134	0.285	6	4.48	2	380,381,387,388,402,450
+MZ598202.1	Cephalopholis spiloparaea	French Polynesia	MOOP_2930	False	False	169	0.359	8	4.73	0	190,194,218,220,261,276,277,282
+ON889213.1	Cephalopholis argus	Indonesia: West Papua Lengguru	REF-17-0751	False	False	124	0.263	6	4.84	1	362,378,387,398,402,454
+ON889300.1	Cephalopholis argus	Indonesia: West Papua Lengguru	REF-17-0891	False	False	124	0.263	6	4.84	1	362,378,387,398,402,454
+PQ628738.1	Cephalopholis nigri	Guinea-Bissau: Bissau, Bissau, Porto de Bandim	AB-042	False	False	468	0.994	25	5.34	4	29,35,45,77,104,190,216,217,223,224,234,239,247,260,261,276,282,299,349,358,370,377,386,398,402
+PQ628739.1	Cephalopholis nigri	Guinea-Bissau: Bissau, Bissau, Porto de Bandim	Bar023	False	False	468	0.994	25	5.34	5	30,35,45,77,104,190,216,217,223,224,234,239,247,260,261,276,282,299,349,358,370,377,386,398,402
+AY949451.1	Cephalopholis nigri			False	False	110	0.234	6	5.45	1	362,370,377,386,398,402
+PX987545.1	Cephalopholis cruentata			False	False	468	0.994	27	5.77	3	31,34,35,37,45,46,68,77,100,109,129,191,216,222,224,234,239,260,276,282,299,301,320,324,387,401,402
+QB104155.1	Cephalopholis cruentata	Atlantic Ocean: Curacao, Blue Bay, slope and wall off small lagoon just southeast of resort	USNM:FISH:414643	False	False	468	0.994	27	5.77	3	31,34,35,37,45,46,68,77,100,109,129,191,216,222,224,234,239,260,276,282,299,301,320,324,387,401,402
+PX987547.1	Cephalopholis panamensis			False	False	469	0.996	29	6.18	2	29,34,35,36,37,45,46,68,77,109,129,190,191,216,222,224,234,239,260,276,282,299,301,320,324,386,387,401,402
+OZ556101.1	Cephalopholis boenak	Australia	OG494	False	False	468	0.994	29	6.2	4	14,29,35,45,46,68,129,188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282,349,378,398,402
+PX804249.1	Cephalopholis boenak	Pacific Ocean	USNM:FISH:471297	False	False	468	0.994	29	6.2	4	14,29,35,45,46,68,129,188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282,349,378,398,402
+PZ025848.1	Cephalopholis boenak	Pacific Ocean	USNM:FISH:477272	False	False	468	0.994	29	6.2	4	14,29,35,45,46,68,129,188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282,349,378,398,402
+PZ112805.1	Cephalopholis boenak	Pacific Ocean	USNM:FISH:471357	False	False	468	0.994	29	6.2	4	14,29,35,45,46,68,129,188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282,349,378,398,402
+PZ143762.1	Cephalopholis boenak	Pacific Ocean	USNM:FISH:477205	False	False	468	0.994	29	6.2	4	14,29,35,45,46,68,129,188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282,349,378,398,402
+PZ210640.1	Cephalopholis boenak		USNM:FISH:403032	False	False	468	0.994	29	6.2	4	14,29,35,45,46,68,129,188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282,349,378,398,402
+PZ612879.1	Cephalopholis boenak	Viet Nam: Khanh Hoa, Nha Trang, Cho Vinh Hai (market).	USNM:FISH:486698	False	False	468	0.994	29	6.2	4	14,29,35,45,46,68,129,188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282,349,378,398,402
+PP824502.1	Cephalopholis cruentata	USA: Gulf of Mexico (southeast of Port O'Connor, Texas)	62193	False	False	217	0.461	14	6.45	0	138,191,216,222,224,234,239,260,276,282,299,301,320,324
+KC537759.1	Cephalopholis boenak		CB20120821A	False	False	469	0.996	32	6.82	2	14,29,35,45,46,68,129,188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282,299,300,301,349,378,398,402
+NC_021134.1	Cephalopholis boenak		CB20120821A	False	True	469	0.996	32	6.82	2	14,29,35,45,46,68,129,188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282,299,300,301,349,378,398,402
+PV263184.1	Cephalopholis panamensis	Mexico: Baja California Sur	SIO:07-57-Cephalopholis panamensis	False	False	141	0.299	10	7.09	0	190,191,216,222,224,234,239,260,276,282
+QB069815.1	Cephalopholis igarashiensis	Pacific Ocean: Philippines, South Cotabato, purchased from General Santos Public Market. Vendor at market stated that fish was caught in vicinity of Maasim, Saragani (province), Mindanao, Philippines.	USNM:FISH:408886	False	False	469	0.996	34	7.25	3	14,29,30,32,33,35,45,68,104,109,123,129,183,193,194,205,216,217,218,221,225,234,239,247,260,276,288,301,320,349,380,381,387,450
+KM656793.1	Cephalopholis sexmaculata		FP10357	False	False	119	0.253	9	7.56	4	351,357,365,366,370,372,373,375,387
+KC593377.1	Cephalopholis argus			False	False	465	0.987	36	7.74	7	12,45,46,55,57,77,104,109,129,131,132,188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,299,324,362,378,387,398,402,454
+NC_022142.1	Cephalopholis argus			False	True	465	0.987	36	7.74	7	12,45,46,55,57,77,104,109,129,131,132,188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,299,324,362,378,387,398,402,454
+OZ541385.1	Cephalopholis argus			False	False	465	0.987	36	7.74	7	12,45,46,55,57,77,104,109,129,131,132,188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,299,324,362,378,387,398,402,454
+PZ210650.1	Cephalopholis argus		USNM:FISH:403253	False	False	465	0.987	36	7.74	7	12,45,46,55,57,77,104,109,129,131,132,188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,299,324,362,378,387,398,402,454
+PZ574750.1	Cephalopholis argus	Viet Nam: Khanh Hoa, Nha Trang, street market on Duong Nguyen Co Thach, northern Nha Trang Bay.	USNM:FISH:486857	False	False	465	0.987	36	7.74	7	12,45,46,55,57,77,104,109,129,131,132,188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,299,324,362,378,387,398,402,454
+PZ574752.1	Cephalopholis argus	Viet Nam: Phu Yen, Tuy Hoa, just outside Cho Dem Tuy Hoa (market).	USNM:FISH:486928	False	False	465	0.987	36	7.74	7	12,45,46,55,57,77,104,109,129,131,132,188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,299,324,362,378,387,398,402,454
+MW239069.1	Cephalopholis argus			False	False	465	0.987	37	7.96	7	12,45,46,55,57,77,104,109,129,131,132,188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,288,299,324,362,378,387,398,402,454
+LC579111.1	Cephalopholis microprion		KAUM:I:79887	False	False	168	0.357	14	8.33	2	190,191,194,216,222,224,234,239,247,260,275,276,282,299
+LC340125.1	Cephalopholis cyanostigma		KAUM:I:79919	False	False	168	0.357	15	8.93	2	190,191,194,216,221,222,224,234,239,247,260,275,276,282,299
+MZ605552.1	Cephalopholis cyanostigma		SW57	False	False	168	0.357	16	9.52	2	190,191,194,216,221,222,224,234,239,247,260,271,275,276,282,299
+PV350501.1	Cephalopholis fulva	French Guiana	FG081	False	False	315	0.669	31	9.84	6	158,179,188,190,191,193,194,215,220,221,224,239,241,247,261,270,276,282,288,301,320,324,377,378,379,380,386,387,398,413,450
+KU064527.1	Cephalopholis nigripinnis x Cephalopholis urodeta	Australia: Christmas Island	CI_XH12_S7	False	False	10	0.021	1	10.0	2	470
+KU064635.1	Cephalopholis urodeta	Australia: Cocos-Keeling Islands	CKI_U12_S7	False	False	10	0.021	1	10.0	2	470
+KU064663.1	Cephalopholis nigripinnis	Maldives	MAL_MN12_S7	False	False	10	0.021	1	10.0	2	470
+LC146239.1	Cephalopholis igarashiensis		OCA(Okinawa Churaumi Aquarium)-P20090205-1	False	False	169	0.359	17	10.06	1	183,193,194,205,216,217,218,221,225,234,239,247,260,276,288,301,320
+LC519394.1	Cephalopholis igarashiensis	Japan:Kagoshima, Amami, Naze Port	NSMT:P:128034	False	False	169	0.359	17	10.06	1	183,193,194,205,216,217,218,221,225,234,239,247,260,276,288,301,320
+LC579114.1	Cephalopholis polleni	Japan:Okinawa, Yaeyama, Yaeyama Fisheries Cooperative Association	NSMT:P:78551	False	False	169	0.359	17	10.06	0	183,193,194,205,216,217,218,223,234,239,247,260,261,276,288,301,320
+LC026635.1	Cephalopholis formosa		KAUM:I:57090	False	False	168	0.357	17	10.12	2	190,191,192,194,216,217,221,222,224,234,239,247,260,275,276,282,299
+MW393450.1	Cephalopholis formosa	Singapore	ZRC57652	False	False	168	0.357	17	10.12	2	190,191,192,194,216,217,221,222,224,234,239,247,260,275,276,282,299
+MW393478.1	Cephalopholis formosa	Singapore	ZRC58041	False	False	168	0.357	17	10.12	2	190,191,192,194,216,217,221,222,224,234,239,247,260,275,276,282,299
+MZ605553.1	Cephalopholis formosa		SW58	False	False	168	0.357	17	10.12	2	190,191,192,194,216,217,221,222,224,234,239,247,260,275,276,282,299
+PP544229.1	Cephalopholis boenak	Philippines	DOS09532-1 12S	False	False	176	0.374	18	10.23	2	188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282
+LC146242.1	Cephalopholis boenak	Japan:Okinawa, off Kin Bay	OCF(Okinawa Churashima Foundation)-P2973	False	False	168	0.357	18	10.71	2	188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282
+MW393239.1	Cephalopholis boenak	Singapore	ZRC(ETH)1037	False	False	168	0.357	18	10.71	2	188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282
+MW393248.1	Cephalopholis boenak	Singapore	ZRC(ETH)1057	False	False	168	0.357	18	10.71	2	188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282
+MW393249.1	Cephalopholis boenak	Singapore	ZRC(ETH)1058	False	False	168	0.357	18	10.71	2	188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282
+MW393390.1	Cephalopholis boenak	Singapore	ZRC(ETH)1723	False	False	168	0.357	18	10.71	2	188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282
+MW393392.1	Cephalopholis boenak	Singapore	ZRC(ETH)1727	False	False	168	0.357	18	10.71	2	188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282
+MW393419.1	Cephalopholis boenak	Singapore	ZRC57349	False	False	168	0.357	18	10.71	2	188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282
+MZ605551.1	Cephalopholis boenak		SW56	False	False	168	0.357	18	10.71	2	188,190,191,194,216,219,220,221,222,224,234,239,247,253,260,275,276,282
+LC499220.1	Cephalopholis argus	Japan:Chiba, Tateyama, Banda	CBM:ZF:19799	False	False	169	0.359	19	11.24	1	188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,299,324
+MZ598289.1	Cephalopholis argus	French Polynesia	MParis0222	False	False	169	0.359	19	11.24	1	188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,299,324
+MZ605550.1	Cephalopholis argus		SW55	False	False	169	0.359	19	11.24	1	188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,299,324
+LC385266.1	Cephalopholis argus		KAUM:I:90127	False	False	169	0.359	20	11.83	1	188,190,191,194,216,217,223,224,234,239,247,253,261,266,275,276,282,288,299,324
+MH085601.1	Cephalopholis miniata		bw4	False	False	7	0.015	1	14.29	1	3
+MH190804.1	Cephalopholis sonnerati		ma1	False	False	7	0.015	1	14.29	1	3
+AY949357.1	Cephalopholis argus			False	False	141	0.299	25	17.73	3	326,327,356,360,362,369,373,376,378,385,386,387,388,391,393,398,402,412,413,414,437,448,450,453,469
+MH085580.1	Cephalopholis cyanostigma		bl4	False	False	5	0.011	1	20.0	0	470
+QB154384.1	Cephalopholis argus	Pacific Ocean: Philippines, Luzon, Batangas	USNM:FISH:403253	False	False	4	0.008	1	25.0	0	3
+QB154388.1	Cephalopholis sexmaculata	Pacific Ocean: Philippines, Luzon, Metro Manila	USNM:FISH:403164	False	False	4	0.008	1	25.0	0	3
+QB391357.1	Cephalopholis cruentata	Curacao: Atlantic Ocean, Curacao	USNM:FISH:414643	False	False	4	0.008	1	25.0	0	3
+KT799646.1	Cephalopholis boenak		F771	False	False	6	0.013	2	33.33	0	468,469
+PQ635155.1	Cephalopholis panamensis	Mexico	Ceppan_mt154	False	False	6	0.013	2	33.33	0	466,470

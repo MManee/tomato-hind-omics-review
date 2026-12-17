@@ -1,0 +1,7 @@
+Mitochondrial records of C. sonnerati: 136
+Mitogenome-length records: KC593378.1, NC_022143.1, OZ556861.1, PZ210651.1
+Partial mitochondrial records: 132
+  by marker: COI 97; 16S 15; 12S 12; ND2 5; CYTB 1; 12S;16S 1; CR 1
+COI records: 97; without a recorded country: 20
+COI records with a Red Sea country: 0
+COI records by country: Australia 5; French Polynesia 3; India 15; Indonesia 18; Japan 6; Malaysia 1; Mauritius 1; New Caledonia 1; Philippines 8; Seychelles 1; South Africa 10; Sri Lanka 1; Taiwan 2; Viet Nam 5; not recorded 20

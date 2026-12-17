@@ -7,3 +7,10 @@ __pycache__/
 data/coi_20261008/bold_raw.json
 data/coi_20261008/bold_records.tsv
 results/coi_analysis/coi_window_alignment_qc_pass.fasta
+
+# NCBI audit: full GenBank download and temporary files are not archived (see README)
+data/ncbi_audit_*/nuccore_all.gb
+data/ncbi_audit_*/have.txt
+data/ncbi_audit_*/todo.txt
+data/ncbi_audit_*/tmp.gb
+data/ncbi_audit_*/batch_*

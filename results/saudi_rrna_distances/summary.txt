@@ -1,0 +1,45 @@
+Run: 2026-12-17 10:38:21
+Python 3.12.15; Biopython 1.88
+Input: data/ncbi_audit_20261215
+
+== 16S rRNA: window = positions 67-551 of KX298697.1 (485 bp)
+Query windows identical: True
+C. oligosticta (independent): KM656818.1 0.0% (0/485)
+C. sonnerati references (coverage >= 0.99, not aberrant): n = 11
+  JX094007.1	1.03%	(5/485)	positions 103,201,267,284,285
+  KC593378.1	1.03%	(5/485)	positions 103,201,267,284,285
+  KM261673.1	1.03%	(5/485)	positions 103,201,267,284,285
+  KT835670.1	1.03%	(5/485)	positions 103,201,267,284,285
+  OZ556861.1	1.03%	(5/485)	positions 103,201,267,284,285
+  PZ210651.1	1.03%	(5/485)	positions 103,201,267,284,285
+  DQ088037.1	1.24%	(6/485)	positions 103,152,201,267,284,285
+  AF297307.1	1.45%	(7/483)	positions 103,201,267,284,285,473,484
+  HQ592260.1	1.65%	(8/485)	positions 103,164,165,185,192,274,284,352
+  HQ592261.1	1.65%	(8/485)	positions 103,164,165,185,192,274,284,352
+  HQ592262.1	1.65%	(8/485)	positions 103,164,165,185,192,274,284,352
+  range 1.03-1.65%
+C. sonnerati records not used as references:
+  JN874619.1: 12 internal gap openings relative to the query window
+  JN874618.1: 10.13% from KC593378.1
+  AY704911.1: 10.24% from KC593378.1
+  MN473572.1: compared over 207 positions only
+  MH190804.1: compared over 4 positions only
+Window positions where KM656818.1 differs from all core C. sonnerati references: 103 (= KX298697.1 position 169; query A, KM656818.1 A, C. sonnerati G), 284 (= KX298697.1 position 350; query T, KM656818.1 T, C. sonnerati C)
+Species with the query combination AT at these positions (records with data at all positions, excluding the submitting study): Cephalopholis oligosticta
+Maximum divergence among core C. sonnerati references: 2.28% (AF297307.1 vs HQ592260.1, 11/483)
+
+== 12S rRNA: window = positions 54-524 of KX298707.1 (471 bp)
+Query windows identical: True
+References compared over >= 400 positions (nearest first):
+  KC593378.1	Cephalopholis sonnerati	0.85%	(4/471)	positions 77,178,190,220
+  OZ556861.1	Cephalopholis sonnerati	0.85%	(4/471)	positions 77,178,190,220
+  PZ210651.1	Cephalopholis sonnerati	0.85%	(4/471)	positions 77,178,190,220
+  KU891818.2	Cephalopholis urodeta	1.27%	(6/471)	positions 31,38,46,220,225,234
+  MZ411547.1	Cephalopholis urodeta	1.27%	(6/471)	positions 31,38,46,220,225,234
+  KJ469385.1	Cephalopholis sexmaculata	1.7%	(8/471)	positions 14,31,46,109,220,234,239,387
+  PZ210646.1	Cephalopholis sexmaculata	1.7%	(8/471)	positions 14,31,46,109,220,234,239,387
+  OZ556071.1	Cephalopholis miniata	2.34%	(11/471)	positions 14,31,38,46,77,109,220,234,239,387,402
+Independent C. oligosticta 12S records (overlap with the window): KM656792.1 101 positions, 0 differences; MH553032.1 84 positions, 0 differences
+Same-submission C. oligosticta records (not used as evidence): KX298703.1 0.0%; KX298704.1 0.0%; KX298705.1 0.0%; KX298706.1 0.0%
+Window positions separating the queries from KC593378.1: 77 (= KX298707.1 position 130), 178 (= KX298707.1 position 231), 190 (= KX298707.1 position 243), 220 (= KX298707.1 position 273)
+

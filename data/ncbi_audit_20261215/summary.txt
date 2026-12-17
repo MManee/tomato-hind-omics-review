@@ -1,0 +1,175 @@
+Records classified: 2353
+16S rRNA sequences extracted: 173; 12S rRNA sequences extracted: 175
+Mitogenome-length records without rRNA annotation: 2 (ON243589.1, OZ362906.1)
+
+Species	records	mitogenome	16S	12S	COI	CYTB	ND2	CR
+Cephalopholis aff. formosa CIFEFGB-CF-007	1	0	0	0	1	0	0	0
+Cephalopholis aitha	2	0	0	0	2	0	0	0
+Cephalopholis argus	291	7	14	18	119	92	12	5
+Cephalopholis aurantia	31	6	8	11	22	5	5	2
+Cephalopholis boenak	360	9	17	24	288	17	15	8
+Cephalopholis cruentata	39	2	10	6	25	2	2	2
+Cephalopholis cyanostigma	54	0	10	6	36	0	0	0
+Cephalopholis formosa	101	0	4	5	76	4	3	0
+Cephalopholis fulva	282	5	16	8	36	4	4	164
+Cephalopholis hemistiktos	94	0	1	4	70	0	0	0
+Cephalopholis igarashiensis	17	1	2	4	11	1	1	1
+Cephalopholis leopardus	34	3	8	6	24	3	3	3
+Cephalopholis microprion	21	1	2	3	18	1	1	1
+Cephalopholis miniata	129	5	23	10	74	6	9	4
+Cephalopholis nigri	13	0	2	4	4	1	0	0
+Cephalopholis nigripinnis	130	0	1	2	79	0	0	0
+Cephalopholis nigripinnis x Cephalopholis urodeta	128	0	0	1	75	0	0	0
+Cephalopholis oligosticta	18	0	7	6	2	0	0	0
+Cephalopholis pachycentron	5	0	1	0	0	1	1	0
+Cephalopholis panamensis	11	1	4	5	2	1	1	1
+Cephalopholis polleni	14	0	1	2	9	0	0	0
+Cephalopholis sexmaculata	49	4	7	10	31	4	6	3
+Cephalopholis sonnerati	211	4	20	17	101	5	9	4
+Cephalopholis sp.	2	0	0	0	2	0	0	0
+Cephalopholis spiloparaea	37	2	4	6	27	2	2	2
+Cephalopholis taeniops	25	2	4	5	6	8	2	2
+Cephalopholis urodeta	254	3	7	12	156	5	6	3
+
+Records of C. oligosticta and C. sonnerati that carry 16S, 12S or are mitogenomes:
+  KM656792.1	Cephalopholis oligosticta	378 bp	12S	no country	L178	Cephalopholis oligosticta voucher L178 12S ribosomal RNA gene, partial sequence;
+  KM656818.1	Cephalopholis oligosticta	554 bp	16S	no country	L178	Cephalopholis oligosticta voucher L178 16S ribosomal RNA gene, partial sequence;
+  KX298691.1	Cephalopholis oligosticta	567 bp	16S	Saudi Arabia	ND_1_rep1	Cephalopholis oligosticta voucher ND_1_rep1 16S ribosomal RNA gene, partial sequ
+  KX298692.1	Cephalopholis oligosticta	566 bp	16S	Saudi Arabia	ND_1_rep2	Cephalopholis oligosticta voucher ND_1_rep2 16S ribosomal RNA gene, partial sequ
+  KX298693.1	Cephalopholis oligosticta	569 bp	16S	Saudi Arabia	ND_2_rep1	Cephalopholis oligosticta voucher ND_2_rep1 16S ribosomal RNA gene, partial sequ
+  KX298694.1	Cephalopholis oligosticta	569 bp	16S	Saudi Arabia	ND_2_rep2	Cephalopholis oligosticta voucher ND_2_rep2 16S ribosomal RNA gene, partial sequ
+  KX298695.1	Cephalopholis oligosticta	567 bp	16S	Saudi Arabia	ND_3_rep1	Cephalopholis oligosticta voucher ND_3_rep1 16S ribosomal RNA gene, partial sequ
+  KX298696.1	Cephalopholis oligosticta	567 bp	16S	Saudi Arabia	ND_3_rep2	Cephalopholis oligosticta voucher ND_3_rep2 16S ribosomal RNA gene, partial sequ
+  KX298703.1	Cephalopholis oligosticta	548 bp	12S	Saudi Arabia	ND_3_rep1	Cephalopholis oligosticta voucher ND_3_rep1 12S ribosomal RNA gene, partial sequ
+  KX298704.1	Cephalopholis oligosticta	548 bp	12S	Saudi Arabia	ND_3_rep2	Cephalopholis oligosticta voucher ND_3_rep2 12S ribosomal RNA gene, partial sequ
+  KX298705.1	Cephalopholis oligosticta	547 bp	12S	Saudi Arabia	ND_5_rep1	Cephalopholis oligosticta voucher ND_5_rep1 12S ribosomal RNA gene, partial sequ
+  KX298706.1	Cephalopholis oligosticta	547 bp	12S	Saudi Arabia	ND_5_rep2	Cephalopholis oligosticta voucher ND_5_rep2 12S ribosomal RNA gene, partial sequ
+  MH553032.1	Cephalopholis oligosticta	337 bp	12S	no country	Ez3_1_12sA	Cephalopholis oligosticta isolate Ez3_1_12sA small subunit ribosomal RNA gene, p
+  AF297307.1	Cephalopholis sonnerati	595 bp	16S	no country	SIO 64-235	Cephalopholis sonnerati 16S ribosomal RNA gene, partial sequence; mitochondrial 
+  AY704911.1	Cephalopholis sonnerati	532 bp	16S	no country		Cephalopholis sonnerati 16S ribosomal RNA gene, partial sequence; mitochondrial
+  AY949404.1	Cephalopholis sonnerati	400 bp	12S	no country		Cephalopholis sonnerati 12S ribosomal RNA gene, partial sequence; mitochondrial
+  DQ088037.1	Cephalopholis sonnerati	623 bp	16S	Indian Ocean		Cephalopholis sonnerati 16S ribosomal RNA gene, partial sequence; mitochondrial
+  HQ592260.1	Cephalopholis sonnerati	572 bp	16S	South Africa	KZN4A16S	Cephalopholis sonnerati voucher KZN4A16S 16S ribosomal RNA gene, partial sequenc
+  HQ592261.1	Cephalopholis sonnerati	572 bp	16S	South Africa	KZN4B16S	Cephalopholis sonnerati voucher KZN4B16S 16S ribosomal RNA gene, partial sequenc
+  HQ592262.1	Cephalopholis sonnerati	572 bp	16S	South Africa	KZN4C16S	Cephalopholis sonnerati voucher KZN4C16S 16S ribosomal RNA gene, partial sequenc
+  HQ592298.1	Cephalopholis sonnerati	493 bp	12S	South Africa	KZN4A	Cephalopholis sonnerati voucher KZN4A 12S ribosomal RNA gene, partial sequence; 
+  HQ592299.1	Cephalopholis sonnerati	493 bp	12S	South Africa	KZN4B	Cephalopholis sonnerati voucher KZN4B 12S ribosomal RNA gene, partial sequence; 
+  HQ592300.1	Cephalopholis sonnerati	493 bp	12S	South Africa	KZN4C	Cephalopholis sonnerati voucher KZN4C 12S ribosomal RNA gene, partial sequence; 
+  JN874618.1	Cephalopholis sonnerati	505 bp	16S	Thailand	KGC013	Cephalopholis sonnerati isolate KGC013 16S ribosomal RNA gene, partial sequence;
+  JN874619.1	Cephalopholis sonnerati	516 bp	16S	Thailand	KGP019	Cephalopholis sonnerati isolate KGP019 16S ribosomal RNA gene, partial sequence;
+  JX094007.1	Cephalopholis sonnerati	581 bp	16S	New Caledonia: Pacific Ocean	1614	Cephalopholis sonnerati 16S ribosomal RNA gene, partial sequence; mitochondrial
+  KC593378.1	Cephalopholis sonnerati	16587 bp	12S;16S;COI;CR;CYTB;ND2	no country		Cephalopholis sonnerati mitochondrion, complete genome
+  KM261673.1	Cephalopholis sonnerati	558 bp	16S	Indonesia: Karangasem, Bali	KRM.01	Cephalopholis sonnerati voucher KRM.01 16S ribosomal RNA gene, partial sequence;
+  KT835670.1	Cephalopholis sonnerati	581 bp	16S	India	CS-01	Cephalopholis sonnerati isolate CS-01 16S ribosomal RNA gene, partial sequence; 
+  KU681001.1	Cephalopholis sonnerati	441 bp	12S	no country		Cephalopholis sonnerati 12S ribosomal RNA gene, partial sequence; mitochondrial
+  KX298697.1	Cephalopholis sonnerati	579 bp	16S	Saudi Arabia	NJ_1_rep2	Cephalopholis sonnerati voucher NJ_1_rep2 16S ribosomal RNA gene, partial sequen
+  KX298698.1	Cephalopholis sonnerati	581 bp	16S	Saudi Arabia	NJ_5_rep1	Cephalopholis sonnerati voucher NJ_5_rep1 16S ribosomal RNA gene, partial sequen
+  KX298699.1	Cephalopholis sonnerati	581 bp	16S	Saudi Arabia	NJ_5_rep2	Cephalopholis sonnerati voucher NJ_5_rep2 16S ribosomal RNA gene, partial sequen
+  KX298707.1	Cephalopholis sonnerati	533 bp	12S	Saudi Arabia	NJ_2_rep1	Cephalopholis sonnerati voucher NJ_2_rep1 12S ribosomal RNA gene, partial sequen
+  KX298708.1	Cephalopholis sonnerati	533 bp	12S	Saudi Arabia	NJ_2_rep2	Cephalopholis sonnerati voucher NJ_2_rep2 12S ribosomal RNA gene, partial sequen
+  KX298709.1	Cephalopholis sonnerati	533 bp	12S	Saudi Arabia	NJ_3_rep1	Cephalopholis sonnerati voucher NJ_3_rep1 12S ribosomal RNA gene, partial sequen
+  KX298710.1	Cephalopholis sonnerati	533 bp	12S	Saudi Arabia	NJ_3_rep2	Cephalopholis sonnerati voucher NJ_3_rep2 12S ribosomal RNA gene, partial sequen
+  LC021263.1	Cephalopholis sonnerati	169 bp	12S	no country	Ichthyological Collection, Museum of Natural Science, University of the Philippines, Visayas, No. 1096	Cephalopholis sonnerati mitochondrial gene for 12S rRNA, partial sequence, speci
+  LC729855.1	Cephalopholis sonnerati	169 bp	12S	Japan:Kochi, Otsuki, off Nishidomari	Kuroshio Biological Research Foundation KBF-I 449	Cephalopholis sonnerati KBF-I 449 mitochondrial gene for 12S rRNA, partial seque
+  MH190804.1	Cephalopholis sonnerati	614 bp	12S;16S	no country	ma1	Cephalopholis sonnerati isolate ma1 12S ribosomal RNA gene, partial sequence; tR
+  MN473572.1	Cephalopholis sonnerati	207 bp	16S	no country	AWFS-F16-0231	Cephalopholis sonnerati voucher AWFS-F16-0231 large subunit ribosomal RNA gene, 
+  MZ598450.1	Cephalopholis sonnerati	169 bp	12S	French Polynesia	Mparis1051	Cephalopholis sonnerati voucher Mparis1051 small subunit ribosomal RNA gene, par
+  NC_022143.1	Cephalopholis sonnerati	16587 bp	12S;16S;COI;CR;CYTB;ND2	no country		Cephalopholis sonnerati mitochondrion, complete genome
+  OZ556861.1	Cephalopholis sonnerati	16587 bp	12S;16S;COI;CYTB;ND2	no country		Cephalopholis sonnerati genome assembly, organelle: mitochondrion
+  PZ210651.1	Cephalopholis sonnerati	16587 bp	12S;16S;COI;CR;CYTB;ND2	no country	USNM:FISH:405896	Cephalopholis sonnerati voucher USNM:FISH:405896 mitochondrion, complete genome
+
+UNVERIFIED records: JN157663.1, JN157664.1, JN157665.1, JN157666.1, JN157667.1, JN157668.1, JN157669.1, JN157670.1, JN157671.1, JN157672.1, JN157673.1, JN157674.1, JN157675.1, JN157676.1, JN157677.1, JN157678.1, JN157679.1, JN157680.1, JN157681.1, JN157682.1, KF714910.1, MF671768.1, ON243589.1
+
+Records created on or after 2026/10/01: 13
+QB081851.1	Cephalopholis boenak	2026/10/04	7080	Cephalopholis boenak voucher USNM:FISH:486698 small subunit ribosomal RNA gene, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, and internal transcribed spacer 2, complete sequence; and large subunit ribosomal RNA gene, partial sequence
+QB104155.1	Cephalopholis cruentata	2026/10/06	16819	Cephalopholis cruentata voucher USNM:FISH:414643 mitochondrion, complete genome
+QB154384.1	Cephalopholis argus	2026/10/14	2473	Cephalopholis argus voucher USNM:FISH:403253 small subunit ribosomal RNA gene, partial sequence; internal transcribed spacer 1, complete sequence; and 5.8S ribosomal RNA gene, partial sequence
+QB154388.1	Cephalopholis sexmaculata	2026/10/14	2523	Cephalopholis sexmaculata voucher USNM:FISH:403164 small subunit ribosomal RNA gene, partial sequence; internal transcribed spacer 1, complete sequence; and 5.8S ribosomal RNA gene, partial sequence
+QB288388.1	Cephalopholis argus	2026/11/09	6847	Cephalopholis argus voucher USNM:FISH:486857 small subunit ribosomal RNA gene, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, and internal transcribed spacer 2, complete sequence; and large subunit ribosomal RNA gene, partial sequence
+QB288393.1	Cephalopholis argus	2026/11/09	6856	Cephalopholis argus voucher USNM:FISH:486928 small subunit ribosomal RNA gene, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, and internal transcribed spacer 2, complete sequence; and large subunit ribosomal RNA gene, partial sequence
+QB391357.1	Cephalopholis cruentata	2026/11/30	1837	Cephalopholis cruentata voucher USNM:FISH:414643 small subunit ribosomal RNA gene, partial sequence
+QB391460.1	Cephalopholis fulva	2026/11/30	3004	Cephalopholis fulva voucher USNM:FISH:414646 small subunit ribosomal RNA gene, partial sequence; internal transcribed spacer 1 and 5.8S ribosomal RNA gene, complete sequence; and internal transcribed spacer 2, partial sequence
+CGWUSA000000000.1	Cephalopholis miniata	2026/11/24	335626	Cephalopholis miniata, whole genome sequencing project
+CGWUSB000000000.1	Cephalopholis miniata	2026/11/24	367871	Cephalopholis miniata, whole genome sequencing project
+CGWUVK000000000.1	Cephalopholis aurantia	2026/11/24	496774	Cephalopholis aurantia, whole genome sequencing project
+CGWUVM000000000.1	Cephalopholis aurantia	2026/11/24	504835	Cephalopholis aurantia, whole genome sequencing project
+QB428703.1	Cephalopholis boenak	2026/12/08	652	Cephalopholis boenak voucher Tamil Nadu cytochrome c oxidase subunit I (COX1) gene, partial cds; mitochondrial
+
+Records longer than 100 kb (nuclear chromosomes/scaffolds; not downloaded): 136
+CM092313.1	Cephalopholis sonnerati	26355224	Cephalopholis sonnerati isolate HN-2023 chromosome 24, whole genome sequence
+CM092312.1	Cephalopholis sonnerati	37537155	Cephalopholis sonnerati isolate HN-2023 chromosome 23, whole genome sequence
+CM092311.1	Cephalopholis sonnerati	37628598	Cephalopholis sonnerati isolate HN-2023 chromosome 22, whole genome sequence
+CM092310.1	Cephalopholis sonnerati	39445893	Cephalopholis sonnerati isolate HN-2023 chromosome 21, whole genome sequence
+CM092309.1	Cephalopholis sonnerati	39178384	Cephalopholis sonnerati isolate HN-2023 chromosome 20, whole genome sequence
+CM092308.1	Cephalopholis sonnerati	40176162	Cephalopholis sonnerati isolate HN-2023 chromosome 19, whole genome sequence
+CM092307.1	Cephalopholis sonnerati	42223431	Cephalopholis sonnerati isolate HN-2023 chromosome 18, whole genome sequence
+CM092306.1	Cephalopholis sonnerati	42581147	Cephalopholis sonnerati isolate HN-2023 chromosome 17, whole genome sequence
+CM092305.1	Cephalopholis sonnerati	41923322	Cephalopholis sonnerati isolate HN-2023 chromosome 16, whole genome sequence
+CM092304.1	Cephalopholis sonnerati	43252101	Cephalopholis sonnerati isolate HN-2023 chromosome 15, whole genome sequence
+CM092303.1	Cephalopholis sonnerati	42776553	Cephalopholis sonnerati isolate HN-2023 chromosome 14, whole genome sequence
+CM092302.1	Cephalopholis sonnerati	42934505	Cephalopholis sonnerati isolate HN-2023 chromosome 13, whole genome sequence
+CM092301.1	Cephalopholis sonnerati	44092975	Cephalopholis sonnerati isolate HN-2023 chromosome 12, whole genome sequence
+CM092300.1	Cephalopholis sonnerati	44957015	Cephalopholis sonnerati isolate HN-2023 chromosome 11, whole genome sequence
+CM092299.1	Cephalopholis sonnerati	44959691	Cephalopholis sonnerati isolate HN-2023 chromosome 10, whole genome sequence
+CM092298.1	Cephalopholis sonnerati	45365319	Cephalopholis sonnerati isolate HN-2023 chromosome 9, whole genome sequence
+CM092297.1	Cephalopholis sonnerati	45779852	Cephalopholis sonnerati isolate HN-2023 chromosome 8, whole genome sequence
+CM092296.1	Cephalopholis sonnerati	45573598	Cephalopholis sonnerati isolate HN-2023 chromosome 7, whole genome sequence
+CM092295.1	Cephalopholis sonnerati	46303879	Cephalopholis sonnerati isolate HN-2023 chromosome 6, whole genome sequence
+CM092294.1	Cephalopholis sonnerati	47778085	Cephalopholis sonnerati isolate HN-2023 chromosome 5, whole genome sequence
+CM092293.1	Cephalopholis sonnerati	47594423	Cephalopholis sonnerati isolate HN-2023 chromosome 4, whole genome sequence
+CM092292.1	Cephalopholis sonnerati	49378711	Cephalopholis sonnerati isolate HN-2023 chromosome 3, whole genome sequence
+CM092291.1	Cephalopholis sonnerati	50792700	Cephalopholis sonnerati isolate HN-2023 chromosome 2, whole genome sequence
+CM092290.1	Cephalopholis sonnerati	51324988	Cephalopholis sonnerati isolate HN-2023 chromosome 1, whole genome sequence
+CM092337.1	Cephalopholis sonnerati	26303548	Cephalopholis sonnerati isolate HN-2023 chromosome 24, whole genome sequence
+CM092336.1	Cephalopholis sonnerati	36851631	Cephalopholis sonnerati isolate HN-2023 chromosome 23, whole genome sequence
+CM092335.1	Cephalopholis sonnerati	37541984	Cephalopholis sonnerati isolate HN-2023 chromosome 22, whole genome sequence
+CM092334.1	Cephalopholis sonnerati	39677386	Cephalopholis sonnerati isolate HN-2023 chromosome 21, whole genome sequence
+CM092333.1	Cephalopholis sonnerati	39401173	Cephalopholis sonnerati isolate HN-2023 chromosome 20, whole genome sequence
+CM092332.1	Cephalopholis sonnerati	40231724	Cephalopholis sonnerati isolate HN-2023 chromosome 19, whole genome sequence
+CM092331.1	Cephalopholis sonnerati	41744830	Cephalopholis sonnerati isolate HN-2023 chromosome 18, whole genome sequence
+CM092330.1	Cephalopholis sonnerati	42547796	Cephalopholis sonnerati isolate HN-2023 chromosome 17, whole genome sequence
+CM092329.1	Cephalopholis sonnerati	42118678	Cephalopholis sonnerati isolate HN-2023 chromosome 16, whole genome sequence
+CM092328.1	Cephalopholis sonnerati	43828159	Cephalopholis sonnerati isolate HN-2023 chromosome 15, whole genome sequence
+CM092327.1	Cephalopholis sonnerati	43051025	Cephalopholis sonnerati isolate HN-2023 chromosome 14, whole genome sequence
+CM092326.1	Cephalopholis sonnerati	42953439	Cephalopholis sonnerati isolate HN-2023 chromosome 13, whole genome sequence
+CM092325.1	Cephalopholis sonnerati	43755261	Cephalopholis sonnerati isolate HN-2023 chromosome 12, whole genome sequence
+CM092324.1	Cephalopholis sonnerati	44801926	Cephalopholis sonnerati isolate HN-2023 chromosome 11, whole genome sequence
+CM092323.1	Cephalopholis sonnerati	45014020	Cephalopholis sonnerati isolate HN-2023 chromosome 10, whole genome sequence
+CM092322.1	Cephalopholis sonnerati	45394934	Cephalopholis sonnerati isolate HN-2023 chromosome 9, whole genome sequence
+CM092321.1	Cephalopholis sonnerati	45577790	Cephalopholis sonnerati isolate HN-2023 chromosome 8, whole genome sequence
+CM092320.1	Cephalopholis sonnerati	45216997	Cephalopholis sonnerati isolate HN-2023 chromosome 7, whole genome sequence
+CM092319.1	Cephalopholis sonnerati	46061443	Cephalopholis sonnerati isolate HN-2023 chromosome 6, whole genome sequence
+CM092318.1	Cephalopholis sonnerati	47067490	Cephalopholis sonnerati isolate HN-2023 chromosome 5, whole genome sequence
+CM092317.1	Cephalopholis sonnerati	47510415	Cephalopholis sonnerati isolate HN-2023 chromosome 4, whole genome sequence
+CM092316.1	Cephalopholis sonnerati	49431029	Cephalopholis sonnerati isolate HN-2023 chromosome 3, whole genome sequence
+CM092315.1	Cephalopholis sonnerati	51135102	Cephalopholis sonnerati isolate HN-2023 chromosome 2, whole genome sequence
+CM092314.1	Cephalopholis sonnerati	52307488	Cephalopholis sonnerati isolate HN-2023 chromosome 1, whole genome sequence
+JBJNIM000000000.1	Cephalopholis panamensis	152280	Cephalopholis panamensis isolate UMSNH 48620, whole genome sequencing project
+OZ362882.1	Cephalopholis fulva	49863777	Cephalopholis fulva genome assembly, chromosome: 1
+OZ362883.1	Cephalopholis fulva	49852604	Cephalopholis fulva genome assembly, chromosome: 2
+OZ362884.1	Cephalopholis fulva	46958019	Cephalopholis fulva genome assembly, chromosome: 3
+OZ362885.1	Cephalopholis fulva	46425201	Cephalopholis fulva genome assembly, chromosome: 4
+OZ362886.1	Cephalopholis fulva	45768255	Cephalopholis fulva genome assembly, chromosome: 5
+OZ362887.1	Cephalopholis fulva	45284844	Cephalopholis fulva genome assembly, chromosome: 6
+OZ362888.1	Cephalopholis fulva	44394958	Cephalopholis fulva genome assembly, chromosome: 7
+OZ362889.1	Cephalopholis fulva	44145212	Cephalopholis fulva genome assembly, chromosome: 8
+OZ362890.1	Cephalopholis fulva	43767868	Cephalopholis fulva genome assembly, chromosome: 9
+OZ362891.1	Cephalopholis fulva	43149345	Cephalopholis fulva genome assembly, chromosome: 10
+OZ362892.1	Cephalopholis fulva	42142236	Cephalopholis fulva genome assembly, chromosome: 11
+
+Assemblies:
+GCA_019142605.1	JJU_Cson_1.0	Cephalopholis sonnerati (tomato hind)	Scaffold	2021/07/06 00:00	SAMN17766311
+GCA_043388385.1	ASM4338838v1	Cephalopholis sonnerati (tomato hind)	Complete Genome	2024/10/21 00:00	SAMN41688836
+GCA_043388425.1	ASM4338842v1	Cephalopholis sonnerati (tomato hind)	Complete Genome	2024/10/21 00:00	SAMN41688836
+GCA_046269485.1	ASM4626948v1	Cephalopholis panamensis (Pacific graysby)	Scaffold	2024/12/24 00:00	SAMN43024864
+GCA_051992465.1	ASM5199246v1	Cephalopholis argus (peacock hind)	Scaffold	2025/08/13 00:00	SAMN46284071
+GCA_977019285.1	fCepFul1.1	Cephalopholis fulva (coney)	Chromosome	2025/11/07 00:00	SAMEA120138581
+GCA_988281125.1	Cephalopholis miniata_haplotype_2_assembly	Cephalopholis miniata (coral hind)	Chromosome	2026/09/17 00:00	SAMEA123450542
+GCA_988281155.1	Cephalopholis miniata_haplotype_1_assembly	Cephalopholis miniata (coral hind)	Chromosome	2026/09/17 00:00	SAMEA123450542
+GCA_988286255.1	Cephalopholis aurantia_OG350_draft	Cephalopholis aurantia (golden hind)	Contig	2026/09/21 00:00	SAMN49597356
+GCA_988286015.1	Cephalopholis sonnerati_OG354_draft	Cephalopholis sonnerati (tomato hind)	Contig	2026/09/21 00:00	SAMN49597358
+GCA_988286835.1	Cephalopholis argus_OG424_draft	Cephalopholis argus (peacock hind)	Contig	2026/09/21 00:00	SAMN49597376
+GCA_988285725.1	Cephalopholis sexmaculata_OG309_draft	Cephalopholis sp. OG309 (ray-finned fishes)	Contig	2026/09/21 00:00	SAMN46352934
+GCA_988284595.1	Cephalopholis boenak_OG494_draft_genome_assembly	Cephalopholis boenak (chocolate hind)	Scaffold	2026/09/21 00:00	SAMN40923377
+GCA_990208291.1	Cephalopholis miniata_OG825_draft	Cephalopholis miniata (coral hind)	Contig	2026/11/27 00:00	SAMEA123450529
+GCA_990208365.1	Cephalopholis aurantia_OG655_draft	Cephalopholis aurantia (golden hind)	Contig	2026/11/27 00:00	SAMEA123450473
